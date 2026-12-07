@@ -39,7 +39,7 @@
 > ✍️ Personal Tech Blog Webapplication
 
 ### 🔥 FurnitureHub &nbsp; [![View Project](https://img.shields.io/badge/Coming%20Soon-%23FF4D00?style=for-the-badge&logo=github&logoColor=white)](https://furniturehubdhangadhi.com/)
-> 🎈 Flask-Based Event Management Web Application  ( Flask , MySQL , Jinja templets )
+> 🎈 NEXT.JS-Based E-Commerce For Furniture Store Dhangadhi ( Flask , MySQL , Jinja templets )
 
 ### 🔥 EventGhar ( NOT LIVE ) &nbsp; [![Coming soon](https://img.shields.io/badge/Coming%20Soon-%23FF4D00?style=for-the-badge&logo=github&logoColor=white)](#)
 > 🎈 Flask-Based Event Management Web Application  ( Flask , MySQL , Jinja templets )
